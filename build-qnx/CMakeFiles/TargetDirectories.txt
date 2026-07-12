@@ -1,0 +1,4 @@
+C:/Users/pc/qnx/build-qnx/CMakeFiles/sentinelrt_qnx.dir
+C:/Users/pc/qnx/build-qnx/CMakeFiles/sentinelrtd.dir
+C:/Users/pc/qnx/build-qnx/CMakeFiles/edit_cache.dir
+C:/Users/pc/qnx/build-qnx/CMakeFiles/rebuild_cache.dir

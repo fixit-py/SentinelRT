@@ -1,0 +1,3 @@
+/home/fixit/qnx/build/CMakeFiles/sentinelrt_qnx.dir
+/home/fixit/qnx/build/CMakeFiles/edit_cache.dir
+/home/fixit/qnx/build/CMakeFiles/rebuild_cache.dir
